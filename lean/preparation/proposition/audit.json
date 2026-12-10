@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Base five is included and bases two through four are outside this question. Roots zero and one are excluded.",
+      "clause": "domain",
+      "conclusion": "Each admitted triple must satisfy the displayed base-seven case or the trivial two-digit family.",
+      "definitions": "Natural numbers model base and root, and Finset ℕ models a finite set of natural exponents.",
+      "dependencies": "Mathlib supplies natural ordering, powers, coprimality and finite sets. The inequalities are explicit premises.",
+      "hypotheses": "The source specifies k greater than four. Lean requires 5 ≤ k and 1 < x exactly as in the frozen statement.",
+      "nonvacuity": "The source example with base seven, root twenty and support {0,1,2,3} meets the bounds and representation condition.",
+      "quantifiers": "The proposition universally binds the base k, natural root x and finite exponent support S.",
+      "scope_and_credit": "Erdős records Mahler’s example and uniqueness suggestion on printed page two of the 1989 reminiscence. Fixed-base finiteness is a separate conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero is permitted as in the printed example. Coprimality forces units digit one in admitted squares.",
+      "clause": "representation",
+      "conclusion": "The representation predicate is a premise of the universal implication to the two classification alternatives.",
+      "definitions": "Nat.Coprime k x and the sum of powers over S encode the archive’s primitive binary-digit square.",
+      "dependencies": "The target uses Mathlib Nat.Coprime, Finset summation, natural exponentiation and equality in its local predicate.",
+      "hypotheses": "The frozen statement expressly requires coprimality and binary digits. Distinct powers have digits zero or one at the stated bases.",
+      "nonvacuity": "Seven and twenty are coprime, and the four powers in the printed example sum to twenty squared.",
+      "quantifiers": "Coprimality and the representation equality concern the same universally bound base, root and finite support.",
+      "scope_and_credit": "The coprimality normalization is from the fixed TrureTuring archive and declaration, and the frozen assumptions expressly disclose it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The source sum starts at one but its immediate example includes exponent zero. Empty support yields zero and violates the root bound.",
+      "clause": "support",
+      "conclusion": "Every support realizing an admissible square requires the same disjunction about the base and root.",
+      "definitions": "The finite set contains exactly positions occupied by digit one, so no exponent is repeated and the remaining digits are zero.",
+      "dependencies": "Finset ℕ enforces finite distinct exponents, and each summand is a natural power of the base.",
+      "hypotheses": "The power sum equals the root squared, and the same predicate requires coprimality. The base and root bounds remain premises.",
+      "nonvacuity": "The support {0,1,2,3} realizes the original base-seven example. The fixed refutation uses support {0,2,3,4,5}.",
+      "quantifiers": "Every finite support S is universally bound alongside the natural base and root, as the equivalent question requires.",
+      "scope_and_credit": "The fixed archive lines 27–37 and module lines 17–37 explain the finite support convention including the units term.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The root bound avoids truncation in natural subtraction. The source parenthetical uses k as root, renamed x in the target.",
+      "clause": "classification",
+      "conclusion": "The frozen proposition states universal uniqueness. The fixed theorem result establishes the negation of that claim.",
+      "definitions": "Pair equality is represented by conjunction of k = 7 and x = 20. The second alternative is the trivial two-digit family.",
+      "dependencies": "Natural equality, conjunction, disjunction and natural subtraction encode the conclusion. The root bound supports equivalence to x squared equals k plus one.",
+      "hypotheses": "Both alternatives are tested under the base and root bounds, coprimality and representation equality.",
+      "nonvacuity": "The base-seven example satisfies the first alternative. The two-digit family realizes the second whenever its base meets the bound.",
+      "quantifiers": "The classification disjunction lies within the universal quantifiers and follows all the hypotheses for each triple.",
+      "scope_and_credit": "The phrase “and perhaps there are no others” is the uniqueness suggestion. The pinned TrureTuring result receives the formal refutation credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ceb1eb1bf2c04e2737b8fff383a0dd36395dc92139a9781d7a19d7f76f18ac20",
+  "repository": "lean4human/L4H-20261210-111025-9302-erdos-mahler-binary-digit-square-uniqueness",
+  "reviewer_operation": "site-review-PXmVOjbZZXap4DdK-CyaXuEt2Nj2RBTbC7Un_UTmRdg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and both decoded translations present the same normalized uniqueness question. Printed page two supplies the binary-digit equation, bases above four, the base-seven identity, tentative uniqueness suggestion and trivial family. The printed example contains exponent zero despite the displayed sum beginning at one. The frozen finite support includes zero, and the assumptions explicitly credit the archive coprimality normalization. Every binder, bound, coprimality and representation premise, and both alternatives are anchored in README and Target. The independent fixed-base finiteness question and small-base infinitude are documented in the paper census. The proposition preserves the uniqueness direction and the pinned result establishes its negation.",
+  "source_digest": "202e51c45c26c560e459f617efebac8965accdc98faff7479f6cdb78053e942e",
+  "target_id": "proposition"
+}
