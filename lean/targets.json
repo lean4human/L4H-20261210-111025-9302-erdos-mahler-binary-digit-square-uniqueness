@@ -24,6 +24,30 @@
           "value": "该问题寻求分类大于四的整数进制下仅由数字 0 和 1 构成且平方根与底数互素的平方数。"
         }
       },
+      "review": {
+        "boundary_cases": "Base five is included. Root one and empty support are excluded by the root bound and square equality. Exponent zero is permitted. Coprimality forces a units digit of one. The root bound makes natural subtraction exact.",
+        "correspondence": {
+          "conclusion": "Every admitted triple has base seven and root twenty or base equal to root squared minus one, the trivial family after renaming the source root variable.",
+          "correspondence": "Unfolding the target definitions gives the same domain, conjunction and implications as the fixed upstream claim. The English and Chinese statements express that universal classification.",
+          "definitions": "The finite set of positions with digit one is represented by Finset ℕ. The sum of powers is the root squared. Coprimality is the explicitly disclosed archive normalization.",
+          "hypotheses": "Natural base and root, base at least five, root above one, coprimality, and equality of the support sum to the square.",
+          "reviewer": "site-review-PXmVOjbZZXap4DdK-CyaXuEt2Nj2RBTbC7Un_UTmRdg",
+          "scope": "The normalized uniqueness question corresponds to the tentative remark on page two. Fixed-base finiteness and small-base infinitude have independent source coordinates.",
+          "source_statement": "Printed page two of Erdős’s 1989 reminiscence gives the binary-digit equation, the base-seven example, the suggestion “and perhaps there are no others,” and the trivial family in parentheses."
+        },
+        "dependencies": "Target.lean imports Mathlib for natural powers, finite sums, coprimality and basic logic. The solution imports the pinned TrureTuring module.",
+        "domains": "The base and root are naturals. The exponent support is a finite set of naturals, including zero as in the source example.",
+        "evidence": {
+          "audit_sha256": "221cee664004a687644706d53fccc1f42a38ddd071f951df6f833042f998448e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ceb1eb1bf2c04e2737b8fff383a0dd36395dc92139a9781d7a19d7f76f18ac20"
+        },
+        "nonvacuity": "The source’s base-seven example with root twenty and support zero through three is an admissible triple. The fixed upstream refutation uses base twelve and root 521.",
+        "preparer": "site-publication-086b58b9f64c5c54f7d79e5bcf586f461e846c46",
+        "reviewer": "site-review-PXmVOjbZZXap4DdK-CyaXuEt2Nj2RBTbC7Un_UTmRdg",
+        "source_sha256": "202e51c45c26c560e459f617efebac8965accdc98faff7479f6cdb78053e942e",
+        "target_digest": "44dcf7e635fa7207768e736f3082b7055450a7be008a74ce41353e4b45839528"
+      },
       "source": {
         "authors": [
           "Paul Erdős"
@@ -34,7 +58,7 @@
         "revision": "086b58b9f64c5c54f7d79e5bcf586f461e846c46",
         "sha256": "202e51c45c26c560e459f617efebac8965accdc98faff7479f6cdb78053e942e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "44dcf7e635fa7207768e736f3082b7055450a7be008a74ce41353e4b45839528"
     }
   }
