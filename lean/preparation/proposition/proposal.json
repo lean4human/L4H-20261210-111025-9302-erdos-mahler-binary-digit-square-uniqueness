@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $k,x$ be natural numbers with $k\\ge 5$ and $x>1$.",
+      "id": "domain",
+      "lean_fragment": "∀ (k x : ℕ) (S : Finset ℕ),\n    5 ≤ k → 1 < x →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Suppose $\\gcd(k,x)=1$ and the base-$k$ expansion of $x^2$ uses only the digits $0$ and $1$.",
+      "id": "representation",
+      "lean_fragment": "Nat.Coprime k x ∧ ∑ i ∈ S, k ^ i = x ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Equivalently, for every finite set $S\\subseteq\\mathbb{N}$ with $\\sum_{i\\in S}k^i=x^2$ and the stated coprimality and size conditions, must one of these two alternatives hold?",
+      "id": "support",
+      "lean_fragment": "∀ (k x : ℕ) (S : Finset ℕ),\n    5 ≤ k → 1 < x → MahlerBinaryBaseSquare k x S →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Is it true that either $(k,x)=(7,20)$ or $k=x^2-1$?",
+      "id": "classification",
+      "lean_fragment": "(k = 7 ∧ x = 20) ∨ k = x ^ 2 - 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-086b58b9f64c5c54f7d79e5bcf586f461e846c46",
+  "reading": {
+    "en": {
+      "contribution": "The frozen proposition formalizes universal classification of coprime base-root pairs into the base-seven example and the trivial two-digit family. The fixed TrureTuring result supplies its negation.",
+      "credit": "Paul Erdős authored the source and records Kurt Mahler’s example and the uniqueness suggestion. The pinned TrureTuring declaration gives the formal refutation.",
+      "motivation": "Erdős’s 1989 reminiscence records Mahler’s base-seven example and the suggestion that it might be the only nontrivial binary-digit square in bases above four.",
+      "statement": "Let $k,x$ be natural numbers with $k\\ge 5$ and $x>1$. Suppose $\\gcd(k,x)=1$ and the base-$k$ expansion of $x^2$ uses only the digits $0$ and $1$. Is it true that either $(k,x)=(7,20)$ or $k=x^2-1$? Equivalently, for every finite set $S\\subseteq\\mathbb{N}$ with $\\sum_{i\\in S}k^i=x^2$ and the stated coprimality and size conditions, must one of these two alternatives hold?",
+      "title": "Mahler’s uniqueness question for coprime squares with binary digits in bases greater than four"
+    },
+    "zh": {
+      "contribution": "冻结命题将互素的底数与平方根的全称分类表达为七进制例子或平凡两位数字解族。固定 TrureTuring 定理给出其否证。",
+      "credit": "Paul Erdős 为回忆文章作者，记载 Kurt Mahler 的例子及唯一性猜测。固定 TrureTuring 声明提供形式化否证。",
+      "motivation": "Erdős 的 1989 年回忆文章记载 Mahler 的七进制例子，并提出大于四的进制中也许没有其他非平凡的 0–1 数字平方。",
+      "statement": "设 $k,x$ 为自然数，满足 $k\\ge 5$、$x>1$、$\\gcd(k,x)=1$，且 $x^2$ 的 $k$ 进制展开仅含数字 $0$ 和 $1$。是否必有 $(k,x)=(7,20)$ 或 $k=x^2-1$？等价地，对任意有限集 $S\\subseteq\\mathbb{N}$，若 $\\sum_{i\\in S}k^i=x^2$ 且满足上述互素及大小条件，是否必有这两种情形之一？",
+      "title": "Mahler 关于大于四的进制中互素 0–1 数字平方的唯一性问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261210-111025-9302-erdos-mahler-binary-digit-square-uniqueness",
+  "review_scope": {
+    "boundary_cases": "Base five is included. Root one and empty support are excluded by the root bound and square equality. Exponent zero is permitted. Coprimality forces a units digit of one. The root bound makes natural subtraction exact.",
+    "correspondence": {
+      "conclusion": "Every admitted triple has base seven and root twenty or base equal to root squared minus one, the trivial family after renaming the source root variable.",
+      "correspondence": "Unfolding the target definitions gives the same domain, conjunction and implications as the fixed upstream claim. The English and Chinese statements express that universal classification.",
+      "definitions": "The finite set of positions with digit one is represented by Finset ℕ. The sum of powers is the root squared. Coprimality is the explicitly disclosed archive normalization.",
+      "hypotheses": "Natural base and root, base at least five, root above one, coprimality, and equality of the support sum to the square.",
+      "reviewer": "site-review-PXmVOjbZZXap4DdK-CyaXuEt2Nj2RBTbC7Un_UTmRdg",
+      "scope": "The normalized uniqueness question corresponds to the tentative remark on page two. Fixed-base finiteness and small-base infinitude have independent source coordinates.",
+      "source_statement": "Printed page two of Erdős’s 1989 reminiscence gives the binary-digit equation, the base-seven example, the suggestion “and perhaps there are no others,” and the trivial family in parentheses."
+    },
+    "dependencies": "Target.lean imports Mathlib for natural powers, finite sums, coprimality and basic logic. The solution imports the pinned TrureTuring module.",
+    "domains": "The base and root are naturals. The exponent support is a finite set of naturals, including zero as in the source example.",
+    "nonvacuity": "The source’s base-seven example with root twenty and support zero through three is an admissible triple. The fixed upstream refutation uses base twelve and root 521.",
+    "preparer": "site-publication-086b58b9f64c5c54f7d79e5bcf586f461e846c46",
+    "reviewer": "site-review-PXmVOjbZZXap4DdK-CyaXuEt2Nj2RBTbC7Un_UTmRdg",
+    "source_sha256": "202e51c45c26c560e459f617efebac8965accdc98faff7479f6cdb78053e942e",
+    "target_digest": "44dcf7e635fa7207768e736f3082b7055450a7be008a74ce41353e4b45839528"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős"
+    ],
+    "locator": "Printed p. 2 (PDF p. 2), “In fact, the only nontrivial solution he found was 7³ + 7² + 7 + 1 = 20², and perhaps there are no others (1 + (k² − 1) = k² counts as trivial).”",
+    "path": "README.md",
+    "prior_credit": "In his 1989 reminiscence Paul Erdős records Kurt Mahler’s base-7 example and the suggestion that there may be no other nontrivial examples. TrureTuring gives a formal counterexample to this uniqueness claim at revision 1161e97e2525bf5f234321685d4420c8c52f30a4, theorem D5.S1.Digit.ErdosMahlerBinaryDigitSquareRefutation.result, with $521^2=12^5+12^4+12^3+12^2+1$. The fixed-base finiteness conjecture is a separate question.",
+    "revision": "086b58b9f64c5c54f7d79e5bcf586f461e846c46",
+    "sha256": "202e51c45c26c560e459f617efebac8965accdc98faff7479f6cdb78053e942e"
+  },
+  "source_digest": "202e51c45c26c560e459f617efebac8965accdc98faff7479f6cdb78053e942e",
+  "sources": {
+    "README.md": {
+      "sha256": "202e51c45c26c560e459f617efebac8965accdc98faff7479f6cdb78053e942e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef MahlerBinaryBaseSquare (k x : ℕ) (S : Finset ℕ) : Prop :=\n  Nat.Coprime k x ∧ ∑ i ∈ S, k ^ i = x ^ 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ (k x : ℕ) (S : Finset ℕ),\n    5 ≤ k → 1 < x → MahlerBinaryBaseSquare k x S →\n      (k = 7 ∧ x = 20) ∨ k = x ^ 2 - 1\n",
+    "state": "preparing",
+    "target_digest": "44dcf7e635fa7207768e736f3082b7055450a7be008a74ce41353e4b45839528"
+  },
+  "target_id": "proposition"
+}
